@@ -8,6 +8,7 @@ https://github.com/xgqfrms/agent-skills
 ## Folder Structure
 
 ```md
+# inside the `/skills` folder
 agent-skill/
 ├── SKILL.md          # Required: `instructions` + `metadata`
 ├── scripts/          # Optional: `executable code`
@@ -26,6 +27,7 @@ name:
 description: 
 ---
 
+## markdown task (instructions + metadata)
 
 
 ```
