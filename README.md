@@ -97,6 +97,18 @@ https://geminicli.com/docs/cli/skills/
 ## codex-agent-skills
 
 
+> openai
+
+
+```sh
+.codex/
+└── skills/
+    └── agent-skill-name/
+        └── SKILL.md
+
+```
+
+
 https://developers.openai.com/codex/skills
 
 
@@ -142,6 +154,7 @@ https://cursor.com/docs/context/skills
 https://opencode.ai/docs/skills/
 
 https://github.com/anomalyco/opencode
+
 
 
 
